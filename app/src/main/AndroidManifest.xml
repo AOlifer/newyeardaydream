@@ -1,10 +1,46 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
+    <!-- Приложение сделано для телевизора, но не требует ни Leanback, ни сенсорного экрана:
+         оно работает и на ТВ-боксах с «телефонным» лаунчером. -->
+    <uses-feature
+        android:name="android.software.leanback"
+        android:required="false" />
+    <uses-feature
+        android:name="android.hardware.touchscreen"
+        android:required="false" />
+
     <application
         android:allowBackup="true"
         android:label="@string/app_name"
         android:supportsRtl="true"
-        android:theme="@style/Theme.NewYearDream" />
+        android:theme="@style/Theme.NewYearDream">
+
+        <!-- Полноэкранная сцена: режим «всегда на экране» и демо-показы. -->
+        <activity
+            android:name=".ui.SceneActivity"
+            android:excludeFromRecents="true"
+            android:exported="false"
+            android:theme="@style/Theme.NewYearDream.Scene" />
+
+        <!-- Заставка Android (Daydream): её запускает система, когда устройство бездействует. -->
+        <service
+            android:name=".dream.NewYearDreamService"
+            android:exported="true"
+            android:label="@string/dream_label"
+            android:permission="android.permission.BIND_DREAM_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.dreams.DreamService" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+
+            <!-- Указывает системе, что это заставка; settingsActivity открывает наш главный экран. -->
+            <meta-data
+                android:name="android.service.dream"
+                android:resource="@xml/dream" />
+        </service>
+
+    </application>
 
 </manifest>
