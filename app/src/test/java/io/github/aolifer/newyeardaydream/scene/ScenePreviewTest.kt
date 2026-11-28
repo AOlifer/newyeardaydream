@@ -23,7 +23,7 @@ import java.util.TimeZone
  * после правок в рисовании достаточно запустить тест и открыть файлы.
  */
 @RunWith(RobolectricTestRunner::class)
-@Config(sdk = [30])
+@Config(sdk = [30], qualifiers = "ru")
 @GraphicsMode(GraphicsMode.Mode.NATIVE)
 class ScenePreviewTest {
 

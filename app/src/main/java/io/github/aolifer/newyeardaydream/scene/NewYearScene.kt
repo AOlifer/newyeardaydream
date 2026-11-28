@@ -35,6 +35,7 @@ internal class NewYearScene(context: Context) {
     private val house = House()
     private val tree = Tree()
     private val snowman = Snowman()
+    private val children = Children(context)
     private val snowfall = Snowfall()
 
     private var stage: Stage? = null
@@ -83,6 +84,7 @@ internal class NewYearScene(context: Context) {
         house.draw(canvas, t)
         tree.draw(canvas, t)
         snowman.draw(canvas, t)
+        children.draw(canvas, t)
         snowfall.draw(canvas, t, dt)
         panel.draw(canvas, state, t)
         canvas.restore()
