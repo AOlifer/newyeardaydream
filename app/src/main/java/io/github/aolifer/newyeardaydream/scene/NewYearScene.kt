@@ -36,6 +36,7 @@ internal class NewYearScene(context: Context) {
     private val tree = Tree()
     private val snowman = Snowman()
     private val children = Children(context)
+    private val dedMoroz = DedMoroz()
     private val snowfall = Snowfall()
 
     private var stage: Stage? = null
@@ -53,6 +54,7 @@ internal class NewYearScene(context: Context) {
         sky.resize(viewWidth, viewHeight, newStage)
         fireworks.resize(newStage)
         landscape.resize(newStage)
+        dedMoroz.resize(newStage)
         snowfall.resize(newStage, snowIntensity)
     }
 
@@ -85,6 +87,8 @@ internal class NewYearScene(context: Context) {
         tree.draw(canvas, t)
         snowman.draw(canvas, t)
         children.draw(canvas, t)
+        // Дед Мороз проходит перед детьми и снеговиком, но под падающим снегом.
+        dedMoroz.draw(canvas, t)
         snowfall.draw(canvas, t, dt)
         panel.draw(canvas, state, t)
         canvas.restore()

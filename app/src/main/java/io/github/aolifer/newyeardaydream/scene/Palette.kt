@@ -40,6 +40,18 @@ internal object Palette {
     const val SCARF_DARK = 0xFFC1121F.toInt()
     const val STICK = 0xFF6B4423.toInt()
 
+    // Дед Мороз: шуба чуть глубже красного шапки снеговика, чтобы фигура читалась объёмной;
+    // опушку и бороду берут уже существующие TREE_SNOW, SNOW и SNOW_LOWER
+    const val DED_COAT = 0xFFCE4348.toInt()
+    const val DED_COAT_DARK = 0xFFA93238.toInt()
+    const val DED_SKIN = 0xFFE9B48C.toInt()
+    const val DED_NOSE = 0xFFE59A85.toInt()
+    const val DED_SACK = 0xFFC89B62.toInt()
+    const val DED_SACK_DARK = 0xFFA87D4C.toInt()
+    const val DED_SACK_MOUTH = 0xFF7E5427.toInt()
+    const val DED_BOOT = 0xFF3A4560.toInt()
+    const val DED_BOOT_DARK = 0xFF2C3550.toInt()
+
     // Домик
     const val WALL = 0xFFB9804A.toInt()
     const val WALL_LINE = 0xFF8A5A30.toInt()

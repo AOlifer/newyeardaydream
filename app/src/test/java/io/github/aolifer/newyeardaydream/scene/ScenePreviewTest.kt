@@ -27,7 +27,14 @@ import java.util.TimeZone
 @GraphicsMode(GraphicsMode.Mode.NATIVE)
 class ScenePreviewTest {
 
-    private data class Frame(val name: String, val nowMillis: Long, val width: Int = FULL_HD_WIDTH, val height: Int = FULL_HD_HEIGHT)
+    private data class Frame(
+        val name: String,
+        val nowMillis: Long,
+        val width: Int = FULL_HD_WIDTH,
+        val height: Int = FULL_HD_HEIGHT,
+        val warmUpFromSeconds: Float = 0f,
+        val warmUpSeconds: Float = WARM_UP_SECONDS,
+    )
 
     private val moscow = TimeZone.getTimeZone("Europe/Moscow")
 
@@ -41,6 +48,14 @@ class ScenePreviewTest {
             Frame("4_celebration", at(2027, Calendar.JANUARY, 1, 0, 0, 20)),
             // Экран 4:3: проверяем, что всё важное осталось в кадре.
             Frame("5_screen_4x3", at(2026, Calendar.DECEMBER, 1, 12), width = 1440),
+            // Дед Мороз проходит перед снеговиком: t = пауза + путь до x=810 при ходе слева направо.
+            // Прогрев короткий — снег и так распределён по кадру равномерно с первого кадра.
+            Frame(
+                "6_ded_moroz",
+                at(2026, Calendar.DECEMBER, 1, 12),
+                warmUpFromSeconds = DED_MOROZ_WARM_UP_FROM,
+                warmUpSeconds = DED_MOROZ_WARM_UP_TO,
+            ),
         )
 
         for (frame in frames) {
@@ -58,8 +73,8 @@ class ScenePreviewTest {
 
         val bitmap = Bitmap.createBitmap(frame.width, frame.height, Bitmap.Config.ARGB_8888)
         val canvas = Canvas(bitmap)
-        var t = 0f
-        while (t < WARM_UP_SECONDS) {
+        var t = frame.warmUpFromSeconds
+        while (t < frame.warmUpSeconds) {
             scene.draw(canvas, t, FRAME_SECONDS)
             t += FRAME_SECONDS
         }
@@ -80,5 +95,9 @@ class ScenePreviewTest {
         const val FULL_HD_HEIGHT = 1080
         const val FRAME_SECONDS = 1f / 30f
         const val WARM_UP_SECONDS = 12f
+
+        // Дед Мороз у снеговика (x=810): пауза 120 с плюс путь до снеговика при ходе слева направо.
+        const val DED_MOROZ_WARM_UP_FROM = 140.7f
+        const val DED_MOROZ_WARM_UP_TO = 141.7f
     }
 }
