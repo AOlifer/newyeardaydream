@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Заставка -->
+    <string name="dream_label">New Year screensaver</string>
+    <string name="title_waiting">New Year %1$d is coming</string>
+    <string name="title_celebrating">Happy New Year!</string>
+    <string name="subtitle_celebrating">Welcome, %1$d!</string>
+    <string name="scene_hint">OK — fireworks · Back — exit</string>
+
+    <plurals name="unit_days">
+        <item quantity="one">day</item>
+        <item quantity="other">days</item>
+    </plurals>
+    <plurals name="unit_hours">
+        <item quantity="one">hour</item>
+        <item quantity="other">hours</item>
+    </plurals>
+    <plurals name="unit_minutes">
+        <item quantity="one">minute</item>
+        <item quantity="other">minutes</item>
+    </plurals>
+    <plurals name="unit_seconds">
+        <item quantity="one">second</item>
+        <item quantity="other">seconds</item>
+    </plurals>
+
+    <!-- Главный экран -->
+    <string name="main_subtitle">Idle screensaver with a New Year countdown</string>
+    <string name="btn_show">Show screensaver</string>
+    <string name="btn_fireworks">Preview fireworks</string>
+    <string name="btn_snow">Snowfall: %1$s</string>
+    <string name="btn_system_settings">Android screensaver settings</string>
+
+    <string name="snow_auto">Auto</string>
+    <string name="snow_light">Light</string>
+    <string name="snow_heavy">Heavy</string>
+
+    <string name="dream_status_active">The screensaver is selected on this device. It starts on its own when the TV is idle.</string>
+    <string name="dream_status_inactive">The screensaver is not selected yet. Open Android settings and choose “New Year screensaver”.</string>
+    <string name="error_no_settings">Couldn’t open screensaver settings</string>
+
+</resources>

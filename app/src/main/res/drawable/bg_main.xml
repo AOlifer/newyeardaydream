@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Фон главного экрана — то же ночное небо, что и в заставке. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <gradient
+        android:angle="270"
+        android:endColor="@color/sky_bottom"
+        android:startColor="@color/sky_top"
+        android:type="linear" />
+</shape>

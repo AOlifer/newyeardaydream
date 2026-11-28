@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Строки по умолчанию — на русском: приложение сделано для русскоязычных детей,
+  и на телевизоре с любым другим языком заставка останется понятной.
+  Английская версия лежит в values-en.
+-->
+<resources>
+
+    <string name="app_name" translatable="false">New Year Dream</string>
+
+    <!-- Заставка -->
+    <string name="dream_label">Новогодняя заставка</string>
+    <string name="title_waiting">До Нового %1$d года</string>
+    <string name="title_celebrating">С Новым годом!</string>
+    <string name="subtitle_celebrating">Наступил %1$d год!</string>
+    <string name="scene_hint">ОК — салют, «Назад» — выход</string>
+
+    <!-- Названия единиц времени согласуются с числом: 1 день, 2 дня, 5 дней -->
+    <plurals name="unit_days">
+        <item quantity="one">день</item>
+        <item quantity="few">дня</item>
+        <item quantity="many">дней</item>
+        <item quantity="other">дня</item>
+    </plurals>
+    <plurals name="unit_hours">
+        <item quantity="one">час</item>
+        <item quantity="few">часа</item>
+        <item quantity="many">часов</item>
+        <item quantity="other">часа</item>
+    </plurals>
+    <plurals name="unit_minutes">
+        <item quantity="one">минута</item>
+        <item quantity="few">минуты</item>
+        <item quantity="many">минут</item>
+        <item quantity="other">минуты</item>
+    </plurals>
+    <plurals name="unit_seconds">
+        <item quantity="one">секунда</item>
+        <item quantity="few">секунды</item>
+        <item quantity="many">секунд</item>
+        <item quantity="other">секунды</item>
+    </plurals>
+
+    <!-- Главный экран -->
+    <string name="main_subtitle">Заставка с отсчётом до Нового года</string>
+    <string name="btn_show">Показать заставку</string>
+    <string name="btn_fireworks">Показать салют</string>
+    <string name="btn_snow">Снегопад: %1$s</string>
+    <string name="btn_system_settings">Настройки заставки Android</string>
+
+    <string name="snow_auto">Авто</string>
+    <string name="snow_light">Мало</string>
+    <string name="snow_heavy">Много</string>
+
+    <string name="dream_status_active">Заставка выбрана в настройках телевизора. Она включится сама, когда он будет бездействовать.</string>
+    <string name="dream_status_inactive">Заставка ещё не выбрана. Откройте настройки Android и выберите «Новогодняя заставка».</string>
+    <string name="error_no_settings">Не удалось открыть настройки заставки</string>
+
+</resources>
