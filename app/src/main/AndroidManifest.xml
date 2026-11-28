@@ -16,6 +16,18 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.NewYearDream">
 
+        <!-- Точка входа: статус заставки, настройки и запуск сцены вручную. -->
+        <activity
+            android:name=".ui.MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LEANBACK_LAUNCHER" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
         <!-- Полноэкранная сцена: режим «всегда на экране» и демо-показы. -->
         <activity
             android:name=".ui.SceneActivity"

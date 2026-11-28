@@ -37,7 +37,7 @@
     <string name="snow_heavy">Heavy</string>
 
     <string name="dream_status_active">The screensaver is selected on this device. It starts on its own when the TV is idle.</string>
-    <string name="dream_status_inactive">The screensaver is not selected yet. Open Android settings and choose “New Year screensaver”.</string>
+    <string name="dream_status_inactive">The screensaver is not selected yet. Open Android settings — “Device Preferences → Screensaver” (on Google TV: “System → Screensaver”) — and choose “New Year screensaver”.</string>
     <string name="error_no_settings">Couldn’t open screensaver settings</string>
 
 </resources>

@@ -53,7 +53,7 @@
     <string name="snow_heavy">Много</string>
 
     <string name="dream_status_active">Заставка выбрана в настройках телевизора. Она включится сама, когда он будет бездействовать.</string>
-    <string name="dream_status_inactive">Заставка ещё не выбрана. Откройте настройки Android и выберите «Новогодняя заставка».</string>
+    <string name="dream_status_inactive">Заставка ещё не выбрана. Откройте настройки Android: «Настройки устройства → Заставка» (на Google TV — «Система → Заставка») — и выберите «Новогодняя заставка».</string>
     <string name="error_no_settings">Не удалось открыть настройки заставки</string>
 
 </resources>

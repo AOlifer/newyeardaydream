@@ -2,7 +2,6 @@
 <resources>
     <!-- Небо и ночной фон -->
     <color name="sky_top">#0A1440</color>
-    <color name="sky_middle">#1E2A78</color>
     <color name="sky_bottom">#5A4BB5</color>
     <color name="night">#0A1440</color>
 
@@ -11,7 +10,6 @@
     <color name="text_secondary">#C9D3F5</color>
     <color name="accent">#FFD166</color>
     <color name="mint">#3DDC97</color>
-    <color name="amber">#FFD166</color>
     <color name="button_bg">#33FFFFFF</color>
     <color name="button_border">#80FFFFFF</color>
     <color name="panel_bg">#33FFFFFF</color>
