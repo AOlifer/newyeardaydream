@@ -227,8 +227,7 @@ internal class DedMoroz(private val groundY: Float = DEFAULT_GROUND_Y) {
 
         canvas.drawPath(browPath, browPaint)
 
-        canvas.drawPath(hatCrownPath, coatPaint)
-        canvas.drawPath(hatTipPath, coatDarkPaint)
+        canvas.drawPath(hatPath, coatPaint)
         canvas.drawCircle(HAT_POMPOM_X, HAT_POMPOM_Y, HAT_POMPOM_RADIUS, beardPaint)
         // Прямая опушка лежит на круглом лице: её края совпадают с изгибом головы,
         // поэтому нигде не остаётся щели фона между опушкой и лицом.
@@ -309,17 +308,15 @@ internal class DedMoroz(private val groundY: Float = DEFAULT_GROUND_Y) {
         moveTo(14f, -377f)
         quadTo(28f, -384f, 42f, -376f)
     }
-    private val hatCrownPath = Path().apply {
-        moveTo(-26f, -410f)
-        cubicTo(-38f, -452f, -16f, -478f, 10f, -474f)
-        cubicTo(36f, -470f, 46f, -442f, 44f, -410f)
-        close()
-    }
-    private val hatTipPath = Path().apply {
-        moveTo(-22f, -412f)
-        quadTo(-54f, -438f, -74f, -426f)
-        quadTo(-88f, -416f, -76f, -402f)
-        quadTo(-52f, -390f, -22f, -402f)
+    // Шапка — один замкнутый контур: тулья и свисающий за затылок кончик составляют единую фигуру,
+    // а не две шапки, положенные друг на другую.
+    private val hatPath = Path().apply {
+        moveTo(-26f, -410f)                                    // задний нижний угол тульи, над опушкой
+        quadTo(-28f, -432f, -34f, -452f)                       // затылок тульи до ложбинки
+        quadTo(-46f, -448f, -46f, -438f)                       // внутренняя сторона кончика вниз
+        cubicTo(-44f, -418f, -68f, -418f, -66f, -438f)         // скруглённый конец кончика
+        cubicTo(-60f, -484f, -24f, -492f, 6f, -488f)           // внешняя сторона кончика до вершины
+        cubicTo(26f, -486f, 42f, -450f, 44f, -410f)            // передний скат тульи
         close()
     }
     private val sleevePath = Path().apply {
@@ -455,7 +452,7 @@ internal class DedMoroz(private val groundY: Float = DEFAULT_GROUND_Y) {
         const val BEARD_BOTTOM = -210f
 
         const val HEAD_LEFT = -94f
-        const val HEAD_TOP = -480f
+        const val HEAD_TOP = -496f
         const val HEAD_RIGHT = 66f
         const val HEAD_BOTTOM = -196f
 
@@ -505,9 +502,9 @@ internal class DedMoroz(private val groundY: Float = DEFAULT_GROUND_Y) {
         const val HAT_BAND_RIGHT = 54f
         const val HAT_BAND_BOTTOM = -386f
         const val HAT_BAND_CORNER = 15f
-        const val HAT_POMPOM_X = -80f
-        const val HAT_POMPOM_Y = -408f
-        const val HAT_POMPOM_RADIUS = 10f
+        const val HAT_POMPOM_X = -56f
+        const val HAT_POMPOM_Y = -422f
+        const val HAT_POMPOM_RADIUS = 10.5f
 
         const val ARM_WIDTH = 20f
         const val ARM_OUTLINE = 5f
