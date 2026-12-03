@@ -28,6 +28,11 @@ out/
 keystore.properties
 keystore.properties.*
 
+# Рабочие материалы вне проекта: превью детских образов и заметки
+# об обслуживании телевизора. Личные, лежат рядом с проектом.
+output/
+tv-maintenance/
+
 # Служебные файлы ОС и редакторов
 .DS_Store
 Thumbs.db
