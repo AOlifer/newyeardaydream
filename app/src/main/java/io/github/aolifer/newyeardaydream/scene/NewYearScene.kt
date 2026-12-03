@@ -88,10 +88,10 @@ internal class NewYearScene(context: Context) {
         house.draw(canvas, t)
         tree.draw(canvas, t)
         snowman.draw(canvas, t)
-        children.draw(canvas, t)
-        // Лисёнок и Дед Мороз ходят по переднему краю поляны; Дед Мороз — поверх спящего лисёнка.
+        // Лисёнок спит и бегает в глубине поляны: он ближе, чем ёлка и домик, но дальше детей.
         fox.draw(canvas, t)
-        // Дед Мороз проходит перед детьми и снеговиком, но под падающим снегом.
+        children.draw(canvas, t)
+        // Дед Мороз идёт по переднему краю, перед всеми, но под падающим снегом.
         dedMoroz.draw(canvas, t)
         snowfall.draw(canvas, t, dt)
         panel.draw(canvas, state, t)
