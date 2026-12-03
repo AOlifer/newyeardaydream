@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<lint>
+    <!-- Баннер для Android TV по руководству платформы хранится одним файлом 320 x 180 (xhdpi):
+         система сама масштабирует его под плотность экрана, другие плотности не нужны.
+         Проверка привязана к папке res, поэтому снимается целиком для этой единственной проверки. -->
+    <issue id="IconMissingDensityFolder">
+        <ignore regexp="Missing density variation folders" />
+    </issue>
+</lint>

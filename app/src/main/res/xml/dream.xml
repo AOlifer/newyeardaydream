@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Описание заставки для системы. Шестерёнка рядом с заставкой в настройках
+     Android открывает главный экран приложения. -->
+<dream xmlns:android="http://schemas.android.com/apk/res/android"
+    android:settingsActivity="io.github.aolifer.newyeardaydream/.ui.MainActivity" />
