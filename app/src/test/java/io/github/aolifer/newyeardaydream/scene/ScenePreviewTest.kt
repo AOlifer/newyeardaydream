@@ -56,6 +56,20 @@ class ScenePreviewTest {
                 warmUpFromSeconds = DED_MOROZ_WARM_UP_FROM,
                 warmUpSeconds = DED_MOROZ_WARM_UP_TO,
             ),
+            // Лисёнок спит под ёлочкой: t = пауза 25 c + забег 5 c + минута сна.
+            Frame(
+                "7_fox_sleeping",
+                at(2026, Calendar.DECEMBER, 1, 12),
+                warmUpFromSeconds = FOX_SLEEP_WARM_UP_FROM,
+                warmUpSeconds = FOX_SLEEP_WARM_UP_TO,
+            ),
+            // Лисёнок убегает вправо мимо детей; заодно проверяем соседство с Дедом Морозом.
+            Frame(
+                "8_fox_running",
+                at(2026, Calendar.DECEMBER, 1, 12),
+                warmUpFromSeconds = FOX_RUN_WARM_UP_FROM,
+                warmUpSeconds = FOX_RUN_WARM_UP_TO,
+            ),
         )
 
         for (frame in frames) {
@@ -99,5 +113,13 @@ class ScenePreviewTest {
         // Дед Мороз у снеговика (x=810): пауза 120 с плюс путь до снеговика при ходе слева направо.
         const val DED_MOROZ_WARM_UP_FROM = 140.7f
         const val DED_MOROZ_WARM_UP_TO = 141.7f
+
+        // Лисёнок спит под ёлочкой: пауза 25 c, забег 5 c, минута сна от 30-й секунды.
+        const val FOX_SLEEP_WARM_UP_FROM = 89f
+        const val FOX_SLEEP_WARM_UP_TO = 90.5f
+
+        // Лисёнок убегает вправо (с 150-й секунды): к концу окна он у x≈900, перед снеговиком.
+        const val FOX_RUN_WARM_UP_FROM = 150.65f
+        const val FOX_RUN_WARM_UP_TO = 151.7f
     }
 }

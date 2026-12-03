@@ -52,6 +52,10 @@ internal object Palette {
     const val DED_BOOT = 0xFF3A4560.toInt()
     const val DED_BOOT_DARK = 0xFF2C3550.toInt()
 
+    // Лисёнок: рыжий чуть теплее морковки снеговика; белые пятна берут TREE_SNOW
+    const val FOX = 0xFFF0924F.toInt()
+    const val FOX_DARK = 0xFFDB7B38.toInt()
+
     // Домик
     const val WALL = 0xFFB9804A.toInt()
     const val WALL_LINE = 0xFF8A5A30.toInt()
